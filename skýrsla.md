@@ -39,7 +39,7 @@ með stuttum útskýringum.
 meðan við þekkingu mína á *javascript* sem er enn í raun og veru smávægileg  
 þá sé ég enga ástæðu til að skrifa javascript á einhvern annan máta  
 þó flækjustigið geti vissulega verið meira  
-þá verður kóðinn Hreinn og fallegur er þessi aðferð er notuð 
+þá verður kóðinn bara svo  Hreinn og fallegur er þessi aðferð er notuð 
 
 
 
