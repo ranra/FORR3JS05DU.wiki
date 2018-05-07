@@ -29,4 +29,13 @@ til þess að function sé *Pure* má það ekki ráða á neitt né breyta "var
 í föll sem hafa eitt "argument" sem kalla á hvort annað  
 þetta er stutt af lambda calculus.
 
+[First class ](https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function) functions er mikið notað í *functional programming*  þetta er leið til að senda og skila falli sem gildi.  
+
+[Higher Order](https://eloquentjavascript.net/05_higher_order.html) functions eru notaðar til að taka inn fall og breyta því án þess að hafa áhrif á upprunalegt function góð dæmi eru map,reduce og concat
+
+
+
+
+
+
 
