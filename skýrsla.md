@@ -34,6 +34,13 @@ til þess að function sé *Pure* má það ekki ráða á neitt né breyta "var
 [Higher Order](https://eloquentjavascript.net/05_higher_order.html) functions eru notaðar til að taka inn fall og breyta því án þess að hafa áhrif á upprunalegt function góð dæmi eru map,reduce og concat
 
 
+Þetta voru nokkur hugtök sem koma fyrir í  [javasript allonge](https://leanpub.com/javascriptallongesix/read)
+með stuttum útskýringum.  
+meðan við þekkingu mína á *javascript* sem er enn í raun og veru smávægileg þá sé ég enga ástæðu til að skrifa javascript á einhvern annan máta en *functional programming* býður uppá þó flækjustigið geti vissulega verið meira  
+þá verður kóðinn Hreinn og fallegur er þessi aðferð er notuð 
+
+
+
 
 
 
