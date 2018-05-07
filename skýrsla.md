@@ -36,7 +36,8 @@ til þess að function sé *Pure* má það ekki ráða á neitt né breyta "var
 
 Þetta voru nokkur hugtök sem koma fyrir í  [javasript allonge](https://leanpub.com/javascriptallongesix/read)
 með stuttum útskýringum.  
-meðan við þekkingu mína á *javascript* sem er enn í raun og veru smávægileg þá sé ég enga ástæðu til að skrifa javascript á einhvern annan máta en *functional programming* býður uppá þó flækjustigið geti vissulega verið meira  
+meðan við þekkingu mína á *javascript* sem er enn í raun og veru smávægileg  
+þá sé ég enga ástæðu til að skrifa javascript á einhvern annan máta en *functional programming* býður uppá þó flækjustigið geti vissulega verið meira  
 þá verður kóðinn Hreinn og fallegur er þessi aðferð er notuð 
 
 
