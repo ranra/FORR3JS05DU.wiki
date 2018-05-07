@@ -7,7 +7,9 @@ Eins og segir í lýsingunni var markmiðið með þessu að bæði læra functi
 Það mætti segja að ég væri kominn með ágætis skilning á [functions](https://developer.mozilla.org/en-US/docs/Glossary/Function) eftir þetta allt saman  
 
 [Pure](http://www.nicoespeon.com/en/2015/01/pure-functions-javascript/) functions er það sem functional programming gengur út á  .
-til þess að function sé *Pure* má það ekki ráða á neitt og breytir  ekki "variables" sem ekki eru í þeirra "scope"  
+til þess að function sé *Pure* má það ekki ráða á neitt né breyta "variables" sem eru utan þeirra "scope"  
 þetta sama function þarf **alltaf** að skila sama svarinu ef send eru inn sömu gögnin.
+
+[Curry](https://blog.benestudio.co/currying-in-javascript-es6-540d2ad09400) er leið til að fækka föllum  sem hafa fleiri en eitt "argument" í föll sem hafa eitt "argument" sem kalla á hvort annað þetta er stutt af lambda calculus.
 
 
