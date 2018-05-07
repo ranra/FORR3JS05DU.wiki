@@ -13,6 +13,12 @@ Hvað varðar *functional programming* þá hef ég komist að kostum og göllum
   * fyrirsjáanlegur
   * auðveldari að ~~debug~~ afpadda
 
+**Gallar**------  
+  * kóðinn gæti orðið lengri 
+  * meira rusl (*garbage collection*)
+  * meira minni notað  [memory og garbage](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
+
+
 
 
 [Pure](http://www.nicoespeon.com/en/2015/01/pure-functions-javascript/) functions er það sem functional programming gengur út á  .
