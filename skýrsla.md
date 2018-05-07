@@ -11,6 +11,7 @@ til þess að function sé *Pure* má það ekki ráða á neitt né breyta "var
 þetta sama function þarf **alltaf** að skila sama svarinu ef send eru inn sömu gögnin.
 
 [Curry](https://blog.benestudio.co/currying-in-javascript-es6-540d2ad09400) er leið til að fækka föllum  sem hafa fleiri en eitt "argument"  
-í föll sem hafa eitt "argument" sem kalla á hvort annað þetta er stutt af lambda calculus.
+í föll sem hafa eitt "argument" sem kalla á hvort annað  
+þetta er stutt af lambda calculus.
 
 
