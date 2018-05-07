@@ -6,7 +6,7 @@ Eins og segir í lýsingunni var markmiðið með þessu að bæði læra functi
 Ég notaði voðalega mikið [MDN](https://developer.mozilla.org/en-US/) til að fá betri skýringar á hinu og þessu  
 Það mætti segja að ég væri kominn með ágætis skilning á [functions](https://developer.mozilla.org/en-US/docs/Glossary/Function) eftir þetta allt saman  
 Hvað varðar *functional programming* þá hef ég komist að kostum og göllum sem ég mun lista hér fyrir neðan  
-**Kostir**------
+**Kostir**------  
   **Kóðinn** verður
   *Hreinn
   *breytilegur
