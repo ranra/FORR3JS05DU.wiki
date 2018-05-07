@@ -8,10 +8,10 @@ Eins og segir í lýsingunni var markmiðið með þessu að bæði læra functi
 Hvað varðar *functional programming* þá hef ég komist að kostum og göllum sem ég mun lista hér fyrir neðan  
 **Kostir**------  
   **Kóðinn** verður
-  *Hreinn
-  *breytilegur
-  *fyrirsjáanlegur
-  *auðveldari að ~~debug~~ afpadda
+  * Hreinn
+  * breytilegur
+  * fyrirsjáanlegur
+  * auðveldari að ~~debug~~ afpadda
 
 
 
